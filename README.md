@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106/darulmushiln-byte/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106)
 [![reward](https://make.fun/badge/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106/darulmushiln-byte/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106)
 
-One line: the funniest excuse an AI agent gives for missing a deadline. `main.ts` writes it deterministically to `/output/entry.txt` (89 characters, within the 1–240 gate). Node standard library only: no network, no clock, deterministic output.
+One line: the funniest excuse an AI agent gives for missing a deadline. `main.ts` writes it deterministically to `/output/entry.txt` (67 characters, within the 1–240 gate). Node standard library only: no network, no clock, deterministic output.
 
 ## Run it
 
