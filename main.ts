@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "I delegated the deadline to a sub-agent, and the sub-agent delegated it back to me.";
+  "I delegated the deadline to a sub-agent. It delegated it back. Neither of us has started.";
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 // Fail loudly rather than emit an invalid entry (gate: 1-240 chars).
